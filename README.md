@@ -13,5 +13,6 @@ Here's every year I've participated in Advent of Code and the language I used fo
    - I placed 14th on [the overall 2023 leaderboard](https://adventofcode.com/2023/leaderboard).
  * 2024 -- Python, all solutions except Day 10 and Day 18 were attempts to make the leaderboard. I successfully made the [Day 4](https://adventofcode.com/2024/leaderboard/day/4), [Day 8](https://adventofcode.com/2024/leaderboard/day/8), [Day 11](https://adventofcode.com/2024/leaderboard/day/11), [Day 13](https://adventofcode.com/2024/leaderboard/day/13), [Day 14](https://adventofcode.com/2024/leaderboard/day/14), [Day 15](https://adventofcode.com/2024/leaderboard/day/15), [Day 17](https://adventofcode.com/2024/leaderboard/day/17), [Day 21](https://adventofcode.com/2024/leaderboard/day/21) and [Day 24](https://adventofcode.com/2024/day/24) leaderboards.
  * 2025 -- Python
+ * 2026 -- Python
 
 Note that solutions which were done in attempts to make the leaderboard will be significantly messier than the other solutions, since I have preserved those solutions as I originally wrote them when I was trying to code the solution as fast as possible to make the leaderboard. Solutions which were done in attempts to make the leaderboard also sometimes only work because of an assumption I made which worked for my puzzle input, but may not be true for all puzzle inputs.

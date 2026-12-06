@@ -86,8 +86,9 @@ int main() {
     }
 
     // Compute cross-correlation of poly1 and poly2:
-    // Take conjugate of poly1, reverse poly1,
-    // then do convolution
+    // First, take the conjugate of poly1, so every character in poly1 has the
+    // opposite angle that it has in poly2. Then, reverse poly1, then do
+    // convolution.
     num N = sz(poly1);
     for (C &x : poly1) x = conj(x);
     reverse(all(poly1));

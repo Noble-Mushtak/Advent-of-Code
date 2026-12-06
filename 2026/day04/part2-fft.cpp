@@ -1,3 +1,6 @@
+// Read explanation on Reddit:
+// https://www.reddit.com/r/adventofcode/comments/1ye2c7h/2026_day_4_c_an_interesting_efficient_solution/
+
 //replace Ofast with O3 for floating-point accuracy
 #pragma GCC optimize("O3,unroll-loops")
 #pragma GCC target("avx2,popcnt,lzcnt,abm,bmi,bmi2,fma")

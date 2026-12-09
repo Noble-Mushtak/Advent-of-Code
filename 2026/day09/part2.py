@@ -82,18 +82,13 @@ solv = Solver()
 def solv_equal(a, b):
     solv.add(Or(Not(a), b))
     solv.add(Or(Not(b), a))
-def diff_one(a, b):
-    return b-a == 1
 for i in range(len(grid)):
     for j in range(len(grid[i])):
-        if i == 1 and j == 1:
-            solv.add(get_order(i, j) == 1)
-        elif grid[i][j] != "#":
-            solv.add(get_order(i, j) >= 2)
+        if grid[i][j] != "#":
             for dx, dy in ALL_DIRS:
                 solv.add(Implies(get_outgoing(i, j, (dx, dy)), get_bool(i, j, (dx, dy))))
                 if (i+dx, j+dy) != (1, 1):
-                    solv.add(Implies(get_outgoing(i, j, (dx, dy)), diff_one(get_order(i, j), get_order(i+dx, j+dy))))
+                    solv.add(Implies(get_outgoing(i, j, (dx, dy)), get_order(i, j) < get_order(i+dx, j+dy)))
             for d in ALL_DIRS:
                 for d2 in ALL_DIRS:
                     if d != d2:
